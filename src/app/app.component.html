@@ -1,0 +1,7 @@
+<div class="container">
+  br
+  <div class="button-container">
+    <button class="toggle-btn" (click)="showSeries = !showSeries">{{ showSeries ? 'Ocultar Series' : 'Mostrar Series' }}</button>
+  </div>
+  <app-api-list *ngIf="showSeries" [apisList]="apis"></app-api-list>
+</div>
